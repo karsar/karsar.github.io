@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: A collection of my GitHub repositories.
+description: Open-source code and data by Karen Sargsyan on GitHub.
 nav: true
 nav_order: 4
 ---
