@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:trophy: **2026 Future Tech Award**: _Pioneering Solution for Early Pancreatic Cancer Detection: PanMETAI — An Integrated ¹H NMR Metabolomics and AI Diagnostic Platform_
+:trophy: **2026 Future Tech Award (Taiwan)**: _Pioneering Solution for Early Pancreatic Cancer Detection: PanMETAI — An Integrated ¹H NMR Metabolomics and AI Diagnostic Platform_
